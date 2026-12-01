@@ -15,9 +15,10 @@ Không bao giờ dùng các font chỉ có bảng mã Latin cơ bản (như Clas
 - **Thông số, tọa độ 4 góc, số đếm, log kỹ thuật:** `JetBrains Mono` hoặc `IBM Plex Mono`.
 
 ## 3. Tỷ lệ chữ tạo cảm giác "Đắt tiền"
-- **H1 Hero:** `clamp(3rem, 10vw, 9.5rem)`, `line-height: 0.88` đến `0.94`, `letter-spacing: -0.04em`.
+- **H1 Hero (Trang chủ / Showcase):** `clamp(3rem, 10vw, 9.5rem)`, `line-height: 0.88` đến `0.94`, `letter-spacing: -0.04em`.
 - **Nhãn 4 góc khung hình (HUD/Editorial Frame):** `11px`, `uppercase`, `letter-spacing: 0.14em`, font Mono, độ mờ 60%.
 - **Độ sâu bề mặt nền tối:** Luôn phủ 1 lớp SVG fractalNoise cố định toàn màn hình (`opacity: 0.03`, `pointer-events: none`) để nền đen không bị phẳng lì như nhựa.
+- **Chế độ Tác vụ cho Trang chức năng (Workspace / Dashboard / Form / Chi tiết):** Giữ nguyên bảng màu, cặp font, đường kẻ `1px` và bề mặt từ Archetype đã chọn, nhưng hạ tỷ lệ chữ về mức dễ đọc & thao tác nhanh (H1 trang con `clamp(1.5rem, 2.5vw, 2.25rem)`, nội dung `14px–16px`, ưu tiên độ tương phản rõ cho input, bảng, thông báo lỗi/trạng thái).
 
 ## 4. Gợi ý Vật thể 3D (Hero Centerpiece) theo loại dự án
 - **Âm thanh / Giọng nói / Nhạc:** Khối cầu Ferrofluid đen lỏng biến dạng theo tần số `AnalyserNode`.

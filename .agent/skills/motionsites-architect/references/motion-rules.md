@@ -21,3 +21,9 @@
 5. **Video-to-Canvas Scrubbing:** Khi dùng video tua theo thanh cuộn, KHÔNG tua trực tiếp thẻ `<video>`. Dùng lệnh FFmpeg tách thành 90–120 ảnh `.webp` nhẹ rồi vẽ lên `<canvas>` theo `progress`:
    ```bash
    ffmpeg -i hero.mp4 -vf "fps=24,scale=1920:-1" -c:v libwebp -quality 80 public/frames/frame_%03d.webp
+   ```
+
+## 4. Quy tắc chuyển động cho Dự án Đa trang & Màn hình chức năng
+- **Preloader chỉ chạy 1 lần mỗi phiên:** Lưu cờ trong `sessionStorage` (hoặc chỉ chạy ở trang chủ lần đầu vào), tuyệt đối không lặp màn đếm `00 -> 100` mỗi khi người dùng bấm chuyển trang con.
+- **Tiết chế trên màn hình tác vụ (Workspace / Dashboard / Form / Bảng dữ liệu):** Không dùng `ScrollTrigger pin`, `scrub` hay nền WebGL nặng gây cản trở thao tác. Chỉ dùng micro-interaction nhanh của `motion/react` (`150ms–250ms` hoặc `spring`) cho chuyển trang nhẹ, tab, modal, drawer, toast và phản hồi trạng thái dữ liệu.
+- **Dọn dẹp khi chuyển route:** Khi đổi trang (Next.js App Router / React Router), luôn reset cuộn về đầu trang, để `useGSAP` tự revert/cleanup `ScrollTrigger`, gọi `ScrollTrigger.refresh()` khi trang mới ổn định, và `dispose()` WebGL geometry/material/renderer nếu rời khỏi trang có 3D.

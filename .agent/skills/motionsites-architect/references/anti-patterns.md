@@ -17,3 +17,10 @@
 - [ ] Cuộn nhanh lên xuống làm `pin-spacer` bị lệch, đè chữ lên section bên dưới.
 - [ ] Bị rò rỉ bộ nhớ WebGL (quên `dispose()` geometry/material/renderer khi unmount) hoặc lag nặng do không giới hạn `dpr`.
 - [ ] Đưa tọa độ chuột vào `useState` khiến React re-render 60 lần/giây.
+
+## Lỗi bỏ sót tính năng & Phá trải nghiệm dự án đa trang
+- [ ] Chỉ thiết kế 1 trang chủ cho đẹp rồi bỏ rơi các trang con, xóa bớt tính năng thật của dự án, hoặc để nút bấm/link điều hướng không hoạt động.
+- [ ] Thay logic/API đang chạy thật trong codebase bằng dữ liệu mock tĩnh chỉ để dựng giao diện nhanh.
+- [ ] Trang chủ mang phong cách điện ảnh nhưng các trang chức năng con lại bị lệch tông (sai bảng màu, sai font, giao diện thô mặc định).
+- [ ] Lặp lại Preloader `00 -> 100` mỗi khi chuyển trang con, hoặc dùng `ScrollTrigger pin` làm cản trở thao tác trên Form / Bảng / Dashboard.
+- [ ] Chuyển route nhưng không reset vị trí cuộn của Lenis hoặc không dọn `ScrollTrigger`/WebGL cũ.
